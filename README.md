@@ -1,13 +1,10 @@
-### Hi there, I'm Isaac Castillo 👋
+### Hey, I'm Isaac 👋
 
-🎓 **Systems Engineering Student** (8th Semester) in Barranquilla, Colombia  
-🕹️ **Game Development Instructor** at STEAM Academy (GameMaker Studio 2)  
-🎯 **Goal:** Gameplay & Systems Programmer building lightweight, high-performance game mechanics.
+I'm a Systems Engineering student in my 8th semester based in Barranquilla, Colombia. Alongside my degree, I work as a Game Development Instructor at STEAM Academy teaching students how to build games in GameMaker Studio 2.
 
-#### 🛠️ Tech Stack & Tools
-- **Engines:** GameMaker Studio 2 (GML), Godot Engine (C# / GDScript)
-- **Languages:** C#, C++, GML, Python, Java, JavaScript
-- **Focus Areas:** Finite State Machines, Combat Systems, Pathfinding Algorithms, Object Pooling
+My main interest is **gameplay programming**—turning game design rules into solid, bug-free code. Right now, I'm putting most of my time into a **MOBA Combat Sandbox** in GameMaker to practice complex ability systems, cooldowns, crowd control, and damage math.
 
-#### 🚀 Current Project
-- **MOBA Combat & Ability Sandbox (GameMaker):** Replicating skillshots, cooldowns, status effects, and damage mitigation formulas.
+**Tools I use regularly:**
+* **Game Dev:** GameMaker Studio 2 (GML), Godot (C# / GDScript)
+* **General Programming:** C#, C++, Python, Java, JS
+* **Patterns & Systems:** State Machines, Pathfinding, Object Pooling
