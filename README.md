@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi there, I'm Isaac Castillo 👋
 
-<!--
-**isaac-castilloleon/isaac-castilloleon** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Systems Engineering Student** (8th Semester) in Barranquilla, Colombia  
+🕹️ **Game Development Instructor** at STEAM Academy (GameMaker Studio 2)  
+🎯 **Goal:** Gameplay & Systems Programmer building lightweight, high-performance game mechanics.
 
-Here are some ideas to get you started:
+#### 🛠️ Tech Stack & Tools
+- **Engines:** GameMaker Studio 2 (GML), Godot Engine (C# / GDScript)
+- **Languages:** C#, C++, GML, Python, Java, JavaScript
+- **Focus Areas:** Finite State Machines, Combat Systems, Pathfinding Algorithms, Object Pooling
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 🚀 Current Project
+- **MOBA Combat & Ability Sandbox (GameMaker):** Replicating skillshots, cooldowns, status effects, and damage mitigation formulas.
